@@ -24,10 +24,22 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Prepare homepage
+      - name: Prepare Markdown pages
         run: |
-          mkdir -p _site
-          cp index.html _site/index.html
+          mkdir site
+          cp -r img site/
+          for page in SAST profile README; do
+            { printf '%s\n' '---' 'layout: default' '---'; sed -e 's|](./SAST.md)|](./)|g' -e 's|](./profile.md)|](profile.html)|g' -e 's|](./README.md)|](contents.html)|g' "$page.md"; } > "site/$page.md"
+          done
+          mv site/SAST.md site/index.md
+          mv site/README.md site/contents.md
+          printf '%s\n' 'theme: jekyll-theme-primer' 'title: Jakkapat Srimek' > site/_config.yml
+
+      - name: Build pages from Markdown
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./site
+          destination: ./_site
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
