@@ -1,9 +1,9 @@
 # การวิเคราะห์ซอร์สโค้ดแบบสถิต (Static Source Code Analysis)
 
 วันความปลอดภัยทางคอมพิวเตอร์สากล (Computer Security Day)  
-ผู้จัดทำ [นายจักรพรรดิ ศรีเมฆ](./profile.md)
+ผู้จัดทำ [นายจักรพรรดิ ศรีเมฆ](https://github.com/jakkapat1513123/Static-source-code-analysis-SAST)
 
-[เปิดรายงานบน GitHub Pages](https://jakkapat1513123.github.io/Static-source-code-analysis-SAST/)
+[ประวัติผู้จัดทำ](./profile.md) · [เปิดรายงานบน GitHub Pages](https://jakkapat1513123.github.io/Static-source-code-analysis-SAST/)
 
 ## 1. คำหลัก
 
