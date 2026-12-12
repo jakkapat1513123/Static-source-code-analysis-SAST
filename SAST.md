@@ -1,6 +1,6 @@
 # Int’l Computer Security Day — Static Source Code Analysis (SAST)
 
-[ประวัติผู้จัดทำ · นายจักรพรรดิ ศรีเมฆ](./profile.md)
+ผู้จัดทำ [นายจักรพรรดิ ศรีเมฆ](https://github.com/jakkapat1513123/Static-source-code-analysis-SAST) · [หน้าโปรไฟล์](./profile.md)
 
 ## 1. คำหลัก
 
